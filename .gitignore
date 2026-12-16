@@ -1,6 +1,43 @@
-.antigravity-ide/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
 venv/
+env/
 .venv/
-.env
+
+# Streamlit
+.streamlit/
+
+# Hugging Face model cache (large files)
+*.bin
+*.safetensors
+*.h5
+*.ot
+*.onnx
+
+# Trained model (large)
+intent_model.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Unnecessary project files
+bottom.py
+expand_dataset.py
+cached_metrics*.json
